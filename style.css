@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Tahoma", "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #eaf6f2;
+    color: #2e2e2e;
+    line-height: 1.7;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #32c787, #2bb0ed);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 8px;
+}
+
+/* Nav */
+nav {
+    background-color: #1fa6a0;
+    text-align: center;
+    padding: 12px 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #fff3b0;
+}
+
+/* Section */
+section {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #1e9f6f;
+    border-bottom: 4px solid #b9f2dc;
+    padding-bottom: 8px;
+    margin-bottom: 22px;
+}
+
+/* Cards */
+.card {
+    background: linear-gradient(to bottom, #ffffff, #f2fff9);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: auto;        /* ไม่บังคับความสูง */
+    max-height: 450px;
+    object-fit: contain; /* แสดงรูปเต็ม */
+    background-color: #eef7f3;
+    border-radius: 16px;
+    margin-bottom: 18px;
+}
+
+
+
+.card h3 {
+    color: #168a5a;
+    margin-bottom: 8px;
+}
+
+/* ===== Place Card Layout ===== */
+.place-card {
+    display: flex;
+    gap: 24px;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* รูปด้านซ้าย */
+.place-image {
+    flex: 0 0 45%;
+}
+
+.place-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* เนื้อหาด้านขวา */
+.place-content {
+    flex: 1;
+    padding: 28px 26px;
+}
+
+.place-content h3 {
+    font-size: 1.6rem;
+    color: #168a5a;
+    margin-bottom: 12px;
+}
+
+.place-desc {
+    font-size: 1.05rem;
+    margin-bottom: 18px;
+    color: #333;
+}
+
+/* ข้อมูลเสริม */
+.place-extra {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    font-size: 0.95rem;
+    color: #1fa6a0;
+}
+
+.place-extra span {
+    background-color: #e6f7f1;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+/* Hover ยังดูมีชีวิต */
+.place-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+}
+
+.places-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.place-card:not(:last-child) {
+    border-bottom: 1px solid #e6f2ee;
+    padding-bottom: 30px;
+}
+
+/* Map */
+iframe {
+    border-radius: 14px;
+}
+
+.map-btn {
+    background: #1fa6a0;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background 0.25s ease;
+}
+
+.map-btn:hover {
+    background: #168a5a;
+}
+
+
+/* Footer */
+footer {
+    background-color: #1fa6a0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .card img {
+        height: 220px;
+    }
+}
+
